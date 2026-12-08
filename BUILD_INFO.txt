@@ -1,0 +1,4 @@
+AquaAlert - Final Exam Build
+Build: 1.1 - Role navigation repair
+Includes: Core PHP application, resident/admin/staff/super-admin modules, explicit role navigation map.
+Update type: Replace project PHP files. Do not re-import SQL if the existing database is already installed.
